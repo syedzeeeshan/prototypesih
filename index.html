@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Rural Rise - Complete Ecosystem for Rural Communities</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#21808D">
+    <meta name="description" content="Rural Rise - Complete ecosystem with LearnSphere, FarmRise, Health services for rural communities">
+</head>
+<body>
+    <div id="app">
+        <!-- Loading Screen -->
+        <div id="loading-screen" class="loading-screen">
+            <div class="loading-container">
+                <div class="loading-spinner">
+                    <div class="spinner-inner">🌾</div>
+                </div>
+                <h1 class="loading-title">Rural Rise</h1>
+                <p class="loading-subtitle">Complete Ecosystem for Rural Communities</p>
+                <div class="loading-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="loading-progress"></div>
+                    </div>
+                    <p class="progress-text">Loading system...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main App Container -->
+        <div id="main-app" class="main-app hidden">
+            <!-- Header -->
+            <header class="app-header">
+                <div class="header-content">
+                    <h1 class="app-title">Rural Rise</h1>
+                    <div class="header-actions">
+                        <button id="connectivity-status" class="status-btn" aria-label="Connection status">
+                            <span class="connection-dot online"></span>
+                        </button>
+                        <button id="notifications-btn" class="status-btn" aria-label="Notifications">
+                            <span>🔔</span>
+                            <span class="notification-badge" id="notification-count">3</span>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Main Content Area -->
+            <main class="main-content">
+                <!-- LearnSphere Tab -->
+                <div id="learnsphere-tab" class="tab-content active">
+                    <div class="tab-container">
+                        <!-- Spotlight Hero Section -->
+                        <div class="spotlight-hero">
+                            <div class="spotlight-badge">⭐ SPOTLIGHT FEATURE</div>
+                            <div class="hero-content">
+                                <div class="hero-icon">🎓</div>
+                                <h2 class="hero-title">LearnSphere</h2>
+                                <p class="hero-subtitle">Complete Education Platform for School & College Students</p>
+                                <div class="hero-stats">
+                                    <div class="stat">
+                                        <span class="stat-number">5,000+</span>
+                                        <span class="stat-label">Video Lessons</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="stat-number">1,250</span>
+                                        <span class="stat-label">Active Students</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="stat-number">85</span>
+                                        <span class="stat-label">Expert Teachers</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Student Profile -->
+                        <div class="student-profile card">
+                            <div class="profile-header">
+                                <div class="profile-avatar">👩‍🎓</div>
+                                <div class="profile-info">
+                                    <h3>Priya Sharma</h3>
+                                    <p>Class 12 - Science Stream</p>
+                                    <p>📍 Nabha, Punjab</p>
+                                </div>
+                                <div class="profile-score">
+                                    <div class="score-circle">
+                                        <span class="score-value">78%</span>
+                                    </div>
+                                    <p>Overall Progress</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Learning Modules -->
+                        <div class="section">
+                            <h3 class="section-title">📚 Learning Modules</h3>
+                            <div class="modules-grid">
+                                <div class="module-card">
+                                    <div class="module-icon">📖</div>
+                                    <div class="module-content">
+                                        <h4>Digital Classroom</h4>
+                                        <p>Interactive live classes</p>
+                                        <div class="module-stats">
+                                            <span>15 classes this week</span>
+                                        </div>
+                                    </div>
+                                    <div class="module-arrow">→</div>
+                                </div>
+
+                                <div class="module-card ai-module">
+                                    <div class="module-icon">🤖</div>
+                                    <div class="module-content">
+                                        <h4>AI Study Assistant</h4>
+                                        <p>Personalized tutoring</p>
+                                        <div class="ai-badge">AI</div>
+                                    </div>
+                                    <div class="module-arrow">→</div>
+                                </div>
+
+                                <div class="module-card">
+                                    <div class="module-icon">📊</div>
+                                    <div class="module-content">
+                                        <h4>Progress Tracking</h4>
+                                        <p>Monitor your learning</p>
+                                        <div class="progress-bar small">
+                                            <div class="progress-fill" style="width: 78%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="module-arrow">→</div>
+                                </div>
+
+                                <div class="module-card">
+                                    <div class="module-icon">🎯</div>
+                                    <div class="module-content">
+                                        <h4>Career Guidance</h4>
+                                        <p>Plan your future</p>
+                                        <div class="module-stats">
+                                            <span>3 career paths</span>
+                                        </div>
+                                    </div>
+                                    <div class="module-arrow">→</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Recent Activities -->
+                        <div class="section">
+                            <h3 class="section-title">📈 Recent Activities</h3>
+                            <div class="activity-list">
+                                <div class="activity-item">
+                                    <div class="activity-icon">✅</div>
+                                    <div class="activity-content">
+                                        <h4>Completed Physics Chapter 12</h4>
+                                        <p>Wave Optics - Score: 85%</p>
+                                        <span class="activity-time">2 hours ago</span>
+                                    </div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon">🤖</div>
+                                    <div class="activity-content">
+                                        <h4>AI Tutor Session</h4>
+                                        <p>Math doubts - Calculus problems</p>
+                                        <span class="activity-time">Yesterday</span>
+                                    </div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon">📝</div>
+                                    <div class="activity-content">
+                                        <h4>Mock Test Taken</h4>
+                                        <p>JEE Main Practice Test 5</p>
+                                        <span class="activity-time">2 days ago</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FarmRise Tab -->
+                <div id="farmrise-tab" class="tab-content">
+                    <div class="tab-container">
+                        <!-- Farm Dashboard -->
+                        <div class="farm-dashboard">
+                            <div class="farm-header">
+                                <h2>🌾 FarmRise Dashboard</h2>
+                                <div class="farm-info">
+                                    <p><strong>Land:</strong> 2 Hectares</p>
+                                    <p><strong>Location:</strong> Nabha, Punjab</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Section Toggle -->
+                        <div class="section-toggle">
+                            <button id="crops-section-btn" class="toggle-btn active">🌱 Crops</button>
+                            <button id="poultry-section-btn" class="toggle-btn">🐔 Poultry</button>
+                        </div>
+
+                        <!-- Crops Section -->
+                        <div id="crops-section" class="section active">
+                            <h3 class="section-title">🌾 Crop Management</h3>
+                            
+                            <!-- Current Crops -->
+                            <div class="crops-grid">
+                                <div class="crop-card">
+                                    <div class="crop-icon">🌾</div>
+                                    <div class="crop-info">
+                                        <h4>Wheat</h4>
+                                        <p>0.8 hectares</p>
+                                        <div class="price-info">₹2,100/quintal <span class="price-change positive">+5%</span></div>
+                                    </div>
+                                </div>
+                                <div class="crop-card">
+                                    <div class="crop-icon">🌾</div>
+                                    <div class="crop-info">
+                                        <h4>Rice</h4>
+                                        <p>1.0 hectares</p>
+                                        <div class="price-info">₹1,950/quintal <span class="price-change negative">-2%</span></div>
+                                    </div>
+                                </div>
+                                <div class="crop-card">
+                                    <div class="crop-icon">🌱</div>
+                                    <div class="crop-info">
+                                        <h4>Cotton</h4>
+                                        <p>0.2 hectares</p>
+                                        <div class="price-info">₹5,800/quintal <span class="price-change positive">+8%</span></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Crop Features -->
+                            <div class="features-grid">
+                                <div class="feature-card">
+                                    <div class="feature-icon">🌦️</div>
+                                    <h4>Weather Monitoring</h4>
+                                    <p>Real-time weather data</p>
+                                    <div class="current-weather">
+                                        <span>28°C ⛅</span>
+                                        <span>Rain expected tomorrow</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="feature-card ai-feature">
+                                    <div class="feature-icon">📱</div>
+                                    <h4>AI Crop Detection</h4>
+                                    <p>Disease & pest identification</p>
+                                    <div class="ai-badge">AI</div>
+                                </div>
+                                
+                                <div class="feature-card">
+                                    <div class="feature-icon">💧</div>
+                                    <h4>Irrigation Scheduler</h4>
+                                    <p>Smart water management</p>
+                                    <div class="next-irrigation">Next: Tomorrow 6 AM</div>
+                                </div>
+                                
+                                <div class="feature-card">
+                                    <div class="feature-icon">📈</div>
+                                    <h4>Market Prices</h4>
+                                    <p>Live commodity tracking</p>
+                                    <div class="market-trend">📈 Wheat prices rising</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Poultry Section -->
+                        <div id="poultry-section" class="section hidden">
+                            <h3 class="section-title">🐔 Poultry Management</h3>
+                            
+                            <!-- Flock Overview -->
+                            <div class="flock-overview">
+                                <div class="flock-stats">
+                                    <div class="stat-card">
+                                        <div class="stat-icon">🐔</div>
+                                        <div class="stat-info">
+                                            <span class="stat-number">60</span>
+                                            <span class="stat-label">Layer Hens</span>
+                                        </div>
+                                    </div>
+                                    <div class="stat-card">
+                                        <div class="stat-icon">🐓</div>
+                                        <div class="stat-info">
+                                            <span class="stat-number">30</span>
+                                            <span class="stat-label">Broilers</span>
+                                        </div>
+                                    </div>
+                                    <div class="stat-card">
+                                        <div class="stat-icon">🦆</div>
+                                        <div class="stat-info">
+                                            <span class="stat-number">10</span>
+                                            <span class="stat-label">Ducks</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="production-card">
+                                    <h4>Daily Egg Production</h4>
+                                    <div class="production-stat">
+                                        <span class="production-number">45</span>
+                                        <span class="production-label">eggs today</span>
+                                    </div>
+                                    <div class="production-trend">↗️ +5 from yesterday</div>
+                                </div>
+                            </div>
+
+                            <!-- Poultry Features -->
+                            <div class="features-grid">
+                                <div class="feature-card">
+                                    <div class="feature-icon">📊</div>
+                                    <h4>Health Monitoring</h4>
+                                    <p>Vaccination schedules</p>
+                                    <div class="next-vaccination">Next: Deworming in 3 days</div>
+                                </div>
+                                
+                                <div class="feature-card">
+                                    <div class="feature-icon">🌾</div>
+                                    <h4>Feed Management</h4>
+                                    <p>Nutrition optimization</p>
+                                    <div class="feed-info">Feed stock: 5 days left</div>
+                                </div>
+                                
+                                <div class="feature-card">
+                                    <div class="feature-icon">💰</div>
+                                    <h4>Expense Tracking</h4>
+                                    <p>Profit analysis</p>
+                                    <div class="profit-info">Monthly profit: ₹8,500</div>
+                                </div>
+                                
+                                <div class="feature-card">
+                                    <div class="feature-icon">👨‍⚕️</div>
+                                    <h4>Expert Consultation</h4>
+                                    <p>Connect with veterinarians</p>
+                                    <div class="consultation-info">Dr. Anil Kumar available</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Health Tab -->
+                <div id="health-tab" class="tab-content">
+                    <div class="tab-container">
+                        <!-- Emergency Section -->
+                        <div class="emergency-section">
+                            <h2>🚨 Emergency Services</h2>
+                            <div class="emergency-grid">
+                                <a href="tel:108" class="emergency-btn ambulance">
+                                    <div class="emergency-icon">🚑</div>
+                                    <div class="emergency-info">
+                                        <h3>Ambulance</h3>
+                                        <p>108</p>
+                                    </div>
+                                </a>
+                                <a href="tel:+91-98765-43210" class="emergency-btn doctor">
+                                    <div class="emergency-icon">👨‍⚕️</div>
+                                    <div class="emergency-info">
+                                        <h3>Dr. Anil Kumar</h3>
+                                        <p>General Medicine</p>
+                                    </div>
+                                </a>
+                                <a href="tel:+91-98765-43211" class="emergency-btn doctor">
+                                    <div class="emergency-icon">👩‍⚕️</div>
+                                    <div class="emergency-info">
+                                        <h3>Dr. Preet Kaur</h3>
+                                        <p>Pediatrics</p>
+                                    </div>
+                                </a>
+                                <button id="first-aid-btn" class="emergency-btn first-aid">
+                                    <div class="emergency-icon">🩹</div>
+                                    <div class="emergency-info">
+                                        <h3>First Aid Guide</h3>
+                                        <p>Emergency procedures</p>
+                                    </div>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Family Health Profiles -->
+                        <div class="section">
+                            <h3 class="section-title">👥 Family Health</h3>
+                            <div class="family-grid">
+                                <div class="family-member">
+                                    <div class="member-avatar">👩‍🎓</div>
+                                    <div class="member-info">
+                                        <h4>Priya Sharma</h4>
+                                        <p>Age: 17</p>
+                                        <p>Condition: Mild Asthma</p>
+                                        <div class="health-status good">Good</div>
+                                    </div>
+                                </div>
+                                <div class="family-member">
+                                    <div class="member-avatar">👩</div>
+                                    <div class="member-info">
+                                        <h4>Sunita Sharma</h4>
+                                        <p>Age: 42</p>
+                                        <p>Condition: Hypertension</p>
+                                        <div class="health-status caution">Monitor</div>
+                                    </div>
+                                </div>
+                                <div class="family-member">
+                                    <div class="member-avatar">👵</div>
+                                    <div class="member-info">
+                                        <h4>Kamala Sharma</h4>
+                                        <p>Age: 68</p>
+                                        <p>Conditions: Diabetes, Arthritis</p>
+                                        <div class="health-status caution">Regular checkup</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- AI Health Companion -->
+                        <div class="ai-health-companion">
+                            <div class="companion-header">
+                                <div class="companion-avatar">🤖</div>
+                                <div class="companion-info">
+                                    <h3>Seema - Your Health Companion</h3>
+                                    <p>Friendly AI for wellness and stress relief</p>
+                                </div>
+                                <button id="chat-seema-btn" class="chat-btn">💬</button>
+                            </div>
+                            <div class="companion-features">
+                                <div class="feature-pill">😌 Stress Relief</div>
+                                <div class="feature-pill">🧘 Meditation Guide</div>
+                                <div class="feature-pill">💡 Study Tips</div>
+                                <div class="feature-pill">😴 Sleep Help</div>
+                            </div>
+                        </div>
+
+                        <!-- Health Services -->
+                        <div class="section">
+                            <h3 class="section-title">🏥 Health Services</h3>
+                            <div class="services-grid">
+                                <div class="service-card">
+                                    <div class="service-icon">🩺</div>
+                                    <h4>Symptom Checker</h4>
+                                    <p>AI-powered health assessment</p>
+                                </div>
+                                <div class="service-card">
+                                    <div class="service-icon">💊</div>
+                                    <h4>Medicine Reminders</h4>
+                                    <p>Track prescriptions</p>
+                                </div>
+                                <div class="service-card">
+                                    <div class="service-icon">📹</div>
+                                    <h4>Telemedicine</h4>
+                                    <p>Video consultations</p>
+                                </div>
+                                <div class="service-card">
+                                    <div class="service-icon">🏥</div>
+                                    <h4>Health Insurance</h4>
+                                    <p>Scheme information</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile Tab -->
+                <div id="profile-tab" class="tab-content">
+                    <div class="tab-container">
+                        <!-- User Profile -->
+                        <div class="user-profile">
+                            <div class="profile-section">
+                                <div class="profile-picture">👨‍🌾</div>
+                                <div class="profile-details">
+                                    <h2>Rajesh Sharma</h2>
+                                    <p>Farmer, Nabha Punjab</p>
+                                    <p>📧 rajesh.sharma@email.com</p>
+                                    <p>📱 +91-98765-43210</p>
+                                </div>
+                                <button class="edit-profile-btn">✏️ Edit</button>
+                            </div>
+                        </div>
+
+                        <!-- Platform Statistics -->
+                        <div class="section">
+                            <h3 class="section-title">📊 Your Rural Rise Journey</h3>
+                            <div class="stats-grid">
+                                <div class="stat-tile">
+                                    <div class="stat-icon">🎓</div>
+                                    <div class="stat-value">78%</div>
+                                    <div class="stat-label">Learning Progress</div>
+                                </div>
+                                <div class="stat-tile">
+                                    <div class="stat-icon">🌾</div>
+                                    <div class="stat-value">35%</div>
+                                    <div class="stat-label">Farm Productivity ↑</div>
+                                </div>
+                                <div class="stat-tile">
+                                    <div class="stat-icon">❤️</div>
+                                    <div class="stat-value">90%</div>
+                                    <div class="stat-label">Health Awareness</div>
+                                </div>
+                                <div class="stat-tile">
+                                    <div class="stat-icon">👥</div>
+                                    <div class="stat-value">1,250</div>
+                                    <div class="stat-label">Community Members</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Settings -->
+                        <div class="section">
+                            <h3 class="section-title">⚙️ Settings</h3>
+                            <div class="settings-list">
+                                <div class="setting-item">
+                                    <div class="setting-info">
+                                        <div class="setting-icon">🌙</div>
+                                        <div class="setting-text">
+                                            <h4>Dark Mode</h4>
+                                            <p>Switch to dark theme</p>
+                                        </div>
+                                    </div>
+                                    <label class="toggle-switch">
+                                        <input type="checkbox" id="dark-mode-toggle">
+                                        <span class="slider"></span>
+                                    </label>
+                                </div>
+                                
+                                <div class="setting-item">
+                                    <div class="setting-info">
+                                        <div class="setting-icon">🗣️</div>
+                                        <div class="setting-text">
+                                            <h4>Voice Navigation</h4>
+                                            <p>Enable voice commands</p>
+                                        </div>
+                                    </div>
+                                    <label class="toggle-switch">
+                                        <input type="checkbox" id="voice-toggle" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                </div>
+                                
+                                <div class="setting-item">
+                                    <div class="setting-info">
+                                        <div class="setting-icon">📱</div>
+                                        <div class="setting-text">
+                                            <h4>Offline Mode</h4>
+                                            <p>Save data for offline use</p>
+                                        </div>
+                                    </div>
+                                    <label class="toggle-switch">
+                                        <input type="checkbox" id="offline-toggle">
+                                        <span class="slider"></span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- App Information -->
+                        <div class="section">
+                            <h3 class="section-title">ℹ️ About Rural Rise</h3>
+                            <div class="app-info">
+                                <p><strong>Version:</strong> 2.0.0</p>
+                                <p><strong>Target Region:</strong> Nabha, Punjab and Rural India</p>
+                                <p><strong>Spotlight Feature:</strong> LearnSphere Educational Platform</p>
+                                <p class="prototype-notice">⚠️ This is a UI Prototype for demonstration</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Bottom Navigation -->
+            <nav class="bottom-nav">
+                <button id="nav-learnsphere" class="nav-item active">
+                    <div class="nav-icon">🎓</div>
+                    <span class="nav-label">LearnSphere</span>
+                    <div class="spotlight-indicator">⭐</div>
+                </button>
+                <button id="nav-farmrise" class="nav-item">
+                    <div class="nav-icon">🌾</div>
+                    <span class="nav-label">FarmRise</span>
+                </button>
+                <button id="nav-health" class="nav-item">
+                    <div class="nav-icon">❤️</div>
+                    <span class="nav-label">Health</span>
+                </button>
+                <button id="nav-profile" class="nav-item">
+                    <div class="nav-icon">👤</div>
+                    <span class="nav-label">Profile</span>
+                </button>
+            </nav>
+        </div>
+
+        <!-- AI Chat Modal -->
+        <div id="ai-chat-modal" class="modal hidden">
+            <div class="modal-content ai-chat">
+                <div class="chat-header">
+                    <div class="chat-avatar">🤖</div>
+                    <div class="chat-info">
+                        <h3>Seema - Health Companion</h3>
+                        <p>Your friendly AI for wellness support</p>
+                    </div>
+                    <button id="close-chat" class="close-btn">✕</button>
+                </div>
+                <div class="chat-messages" id="chat-messages">
+                    <div class="message ai-message">
+                        <div class="message-avatar">🤖</div>
+                        <div class="message-content">
+                            <p>Hello! I'm Seema, your health companion. I'm here to help you with stress relief, study tips, and wellness advice. How are you feeling today?</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="chat-input">
+                    <input type="text" id="chat-input" placeholder="Type your message...">
+                    <button id="send-message" class="send-btn">➤</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- First Aid Modal -->
+        <div id="first-aid-modal" class="modal hidden">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>🩹 First Aid Guide</h3>
+                    <button id="close-first-aid" class="close-btn">✕</button>
+                </div>
+                <div class="first-aid-content">
+                    <div class="first-aid-item">
+                        <h4>🫁 CPR Steps</h4>
+                        <ol>
+                            <li>Check for responsiveness</li>
+                            <li>Call for help (108)</li>
+                            <li>Place heel of hand on chest center</li>
+                            <li>Push hard and fast 100-120 times per minute</li>
+                        </ol>
+                    </div>
+                    <div class="first-aid-item">
+                        <h4>🩸 Bleeding Control</h4>
+                        <ol>
+                            <li>Apply direct pressure with clean cloth</li>
+                            <li>Elevate injured area above heart</li>
+                            <li>Maintain pressure until help arrives</li>
+                        </ol>
+                    </div>
+                    <div class="first-aid-item">
+                        <h4>🔥 Burns Treatment</h4>
+                        <ol>
+                            <li>Cool with running water for 20 minutes</li>
+                            <li>Remove loose clothing</li>
+                            <li>Cover with sterile gauze</li>
+                            <li>Seek medical attention</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Voice Button -->
+        <button id="voice-btn" class="voice-btn" aria-label="Voice Commands">
+            <div class="voice-icon">🎤</div>
+            <div class="voice-pulse"></div>
+        </button>
+
+        <!-- Notification Toast -->
+        <div id="notification" class="notification hidden">
+            <div class="notification-content">
+                <span class="notification-icon" id="notification-icon">ℹ️</span>
+                <span class="notification-message" id="notification-message"></span>
+                <button class="notification-close" id="notification-close">✕</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
